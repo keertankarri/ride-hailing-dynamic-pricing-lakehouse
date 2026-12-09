@@ -4,3 +4,4 @@ __pycache__/
 data/raw/*.parquet
 mlruns/
 .envdata/*.duckdb*
+ml/*.joblib
