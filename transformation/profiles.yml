@@ -1,0 +1,17 @@
+bengaluru_lakehouse:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "../data/lakehouse.duckdb"
+      extensions:
+        - httpfs
+        - parquet
+      secrets:
+        - type: s3
+          key_id: "admin"
+          secret: "password123"
+          region: "us-east-1"
+          endpoint: "localhost:9000"
+          use_ssl: false
+          url_style: "path"

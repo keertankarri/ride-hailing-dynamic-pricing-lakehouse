@@ -1,0 +1,14 @@
+name: "bengaluru_surge_lakehouse"
+version: "1.0.0"
+config-version: 2
+
+profile: "bengaluru_lakehouse"
+
+model-paths: ["models"]
+
+models:
+  bengaluru_surge_lakehouse:
+    silver:
+      +materialized: table
+    gold:
+      +materialized: table

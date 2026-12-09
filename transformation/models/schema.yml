@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_bengaluru_traffic
+    description: "Cleaned and deduplicated live Bengaluru traffic and weather readings."
+    columns:
+      - name: event_time_ist
+        tests: [not_null]
+      - name: zone_id
+        tests: [not_null]
+      - name: speed_ratio
+        tests: [not_null]
+
+  - name: fct_zone_surge_features
+    description: "Gold ML feature table with lag metrics and dynamic surge multipliers."
+    columns:
+      - name: zone_id
+        tests: [not_null]
+      - name: surge_multiplier
+        tests: [not_null]

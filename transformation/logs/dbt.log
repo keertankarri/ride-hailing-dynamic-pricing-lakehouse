@@ -1,0 +1,812 @@
+[0m14:28:26.172318 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7feacc78dd30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7feace550b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7feacaf9f9d0>]}
+
+
+============================== 14:28:26.179158 | bebfa292-f9ea-4603-8e93-1bbfac40e5f8 ==============================
+[0m14:28:26.179158 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:28:26.180155 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'empty': 'None', 'log_cache_events': 'False', 'log_format': 'default', 'no_print': 'None', 'log_path': 'logs', 'write_json': 'True', 'invocation_command': 'dbt debug --profiles-dir .', 'quiet': 'False', 'use_colors': 'True', 'partial_parse': 'True', 'version_check': 'True', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '.', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'introspect': 'True', 'hints_enabled': 'True', 'target_path': 'None', 'static_parser': 'True', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'maximum_seed_size_mib': '1'}
+[0m14:28:26.202380 [info ] [MainThread]: dbt version: 1.12.8
+[0m14:28:26.203127 [info ] [MainThread]: python version: 3.14.4
+[0m14:28:26.203745 [info ] [MainThread]: python path: /home/nineleaps/ride-hailing-lakehouse/.venv/bin/python3
+[0m14:28:26.204362 [info ] [MainThread]: os info: Linux-7.0.0-44-generic-x86_64-with-glibc2.43
+[0m14:28:26.204979 [info ] [MainThread]: Using profiles dir at .
+[0m14:28:26.205593 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m14:28:26.206204 [info ] [MainThread]: Using dbt_project.yml file at /home/nineleaps/ride-hailing-lakehouse/transformation/dbt_project.yml
+[0m14:28:26.206840 [info ] [MainThread]: Configuration:
+[0m14:28:26.207796 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m14:28:26.209170 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:28:26.210150 [info ] [MainThread]: Required dependencies:
+[0m14:28:26.211378 [debug] [MainThread]: Executing "git --help"
+[0m14:28:26.215986 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:28:26.216879 [debug] [MainThread]: STDERR: "b''"
+[0m14:28:26.217532 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:28:26.218188 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m14:28:26.218993 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m14:28:26.220074 [info ] [MainThread]: dbt looked for a profiles.yml file in ./profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m14:28:26.220855 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </home/nineleaps/ride-hailing-lakehouse/transformation/dbt_project.yml> not found
+
+[0m14:28:26.222947 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.20827472, "process_in_blocks": "67208", "process_kernel_time": 0.292414, "process_mem_max_rss": "119208", "process_out_blocks": "16", "process_user_time": 2.845567}
+[0m14:28:26.224098 [debug] [MainThread]: Command `dbt debug` failed at 14:28:26.223771 after 0.21 seconds
+[0m14:28:26.225116 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7feacb1ca9e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7feacb1d3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7feacafdb350>]}
+[0m14:28:26.226505 [debug] [MainThread]: Flushing usage events
+[0m14:28:27.478588 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:28:30.589863 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x793dc1f89d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x793dc3da0b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x793dc080b9d0>]}
+
+
+============================== 14:28:30.595188 | 64366c09-c46c-4803-9d80-a4c41207138c ==============================
+[0m14:28:30.595188 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:28:30.596275 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'partial_parse': 'True', 'quiet': 'False', 'hints_enabled': 'True', 'write_json': 'True', 'log_format': 'default', 'warn_error': 'None', 'indirect_selection': 'eager', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'maximum_seed_size_mib': '1', 'profiles_dir': '.', 'fail_fast': 'False', 'introspect': 'True', 'no_print': 'None', 'invocation_command': 'dbt run --profiles-dir .', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'static_parser': 'True', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'empty': 'False'}
+[0m14:28:30.597252 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/nineleaps/ride-hailing-lakehouse/transformation/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:28:30.598828 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.16625795, "process_in_blocks": "0", "process_kernel_time": 0.148877, "process_mem_max_rss": "119596", "process_out_blocks": "0", "process_user_time": 2.445982}
+[0m14:28:30.599719 [debug] [MainThread]: Command `dbt run` failed at 14:28:30.599530 after 0.17 seconds
+[0m14:28:30.600391 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x793dc078c8a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x793dc079ad50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x793dc0807ac0>]}
+[0m14:28:30.601139 [debug] [MainThread]: Flushing usage events
+[0m14:28:31.982996 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:28:35.312078 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ce41b99d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ce439b4a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ce4041b9d0>]}
+
+
+============================== 14:28:35.318369 | 5d20441a-1276-45d7-9074-e49ee8ca292f ==============================
+[0m14:28:35.318369 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:28:35.321559 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'invocation_command': 'dbt test --profiles-dir .', 'cache_selected_only': 'False', 'maximum_seed_size_mib': '1', 'no_print': 'None', 'fail_fast': 'False', 'debug': 'False', 'introspect': 'True', 'indirect_selection': 'eager', 'version_check': 'True', 'write_json': 'True', 'target_path': 'None', 'partial_parse': 'True', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'hints_enabled': 'True', 'empty': 'None', 'profiles_dir': '.', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'static_parser': 'True', 'log_format': 'default'}
+[0m14:28:35.322549 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/nineleaps/ride-hailing-lakehouse/transformation/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:28:35.324464 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": false, "command_wall_clock_time": 0.16674806, "process_in_blocks": "0", "process_kernel_time": 0.147359, "process_mem_max_rss": "119644", "process_out_blocks": "0", "process_user_time": 2.502107}
+[0m14:28:35.326045 [debug] [MainThread]: Command `dbt test` failed at 14:28:35.325787 after 0.17 seconds
+[0m14:28:35.326851 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ce4039c8a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ce403aad50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ce40413ac0>]}
+[0m14:28:35.327643 [debug] [MainThread]: Flushing usage events
+[0m14:28:36.590653 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:49:24.586752 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cb063b99d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cb0659b0b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cb0623a79d0>]}
+
+
+============================== 14:49:24.591934 | 14d6a5f3-75d7-47b0-80c3-4ef5dbf4b6d0 ==============================
+[0m14:49:24.591934 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:49:24.592915 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'debug': 'False', 'quiet': 'False', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'target_path': 'None', 'no_print': 'None', 'version_check': 'True', 'write_json': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'invocation_command': 'dbt debug --profiles-dir .', 'introspect': 'True', 'use_experimental_parser': 'False', 'hints_enabled': 'True', 'log_cache_events': 'False', 'empty': 'None', 'profiles_dir': '.', 'partial_parse': 'True', 'use_colors': 'True', 'fail_fast': 'False', 'warn_error': 'None', 'log_path': '/home/nineleaps/ride-hailing-lakehouse/transformation/logs'}
+[0m14:49:24.607667 [info ] [MainThread]: dbt version: 1.12.8
+[0m14:49:24.608400 [info ] [MainThread]: python version: 3.14.4
+[0m14:49:24.608996 [info ] [MainThread]: python path: /home/nineleaps/ride-hailing-lakehouse/.venv/bin/python3
+[0m14:49:24.609582 [info ] [MainThread]: os info: Linux-7.0.0-44-generic-x86_64-with-glibc2.43
+[0m14:49:24.947430 [info ] [MainThread]: Using profiles dir at .
+[0m14:49:24.948202 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m14:49:24.948854 [info ] [MainThread]: Using dbt_project.yml file at /home/nineleaps/ride-hailing-lakehouse/transformation/dbt_project.yml
+[0m14:49:24.954766 [info ] [MainThread]: adapter type: duckdb
+[0m14:49:24.955601 [info ] [MainThread]: adapter version: 1.11.1
+[0m14:49:25.219573 [info ] [MainThread]: Configuration:
+[0m14:49:25.220544 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m14:49:25.221389 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m14:49:25.222241 [info ] [MainThread]: Required dependencies:
+[0m14:49:25.223155 [debug] [MainThread]: Executing "git --help"
+[0m14:49:25.227507 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:49:25.228481 [debug] [MainThread]: STDERR: "b''"
+[0m14:49:25.229087 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:49:25.229709 [info ] [MainThread]: Connection:
+[0m14:49:25.230345 [info ] [MainThread]:   database: lakehouse
+[0m14:49:25.231111 [info ] [MainThread]:   schema: main
+[0m14:49:25.231786 [info ] [MainThread]:   path: ../data/lakehouse.duckdb
+[0m14:49:25.232399 [info ] [MainThread]:   config_options: None
+[0m14:49:25.233182 [info ] [MainThread]:   extensions: ['httpfs', 'parquet']
+[0m14:49:25.233940 [info ] [MainThread]:   settings: {}
+[0m14:49:25.234807 [info ] [MainThread]:   external_root: .
+[0m14:49:25.235880 [info ] [MainThread]:   use_credential_provider: None
+[0m14:49:25.236695 [info ] [MainThread]:   attach: None
+[0m14:49:25.237368 [info ] [MainThread]:   filesystems: None
+[0m14:49:25.238233 [info ] [MainThread]:   remote: None
+[0m14:49:25.238957 [info ] [MainThread]:   plugins: None
+[0m14:49:25.240031 [info ] [MainThread]:   disable_transactions: False
+[0m14:49:25.241138 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:49:25.341885 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m14:49:25.392167 [debug] [MainThread]: Using duckdb connection "debug"
+[0m14:49:25.392892 [debug] [MainThread]: On debug: select 1 as id
+[0m14:49:25.393525 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:49:33.117035 [debug] [MainThread]: SQL status: OK in 7.723 seconds
+[0m14:49:33.120780 [debug] [MainThread]: On debug: Close
+[0m14:49:33.122886 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m14:49:33.124619 [info ] [MainThread]: [32mAll checks passed![0m
+[0m14:49:33.128216 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 8.692428, "process_in_blocks": "77632", "process_kernel_time": 0.706343, "process_mem_max_rss": "257148", "process_out_blocks": "114448", "process_user_time": 5.354603}
+[0m14:49:33.130539 [debug] [MainThread]: Command `dbt debug` succeeded at 14:49:33.129975 after 8.70 seconds
+[0m14:49:33.132751 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m14:49:33.134463 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cb05d40eea0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cb05d2b55b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cb0623e4050>]}
+[0m14:49:33.136278 [debug] [MainThread]: Flushing usage events
+[0m14:49:34.643345 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:49:37.930090 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7acea8589d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aceaa34cb90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7acea6e0b9d0>]}
+
+
+============================== 14:49:37.935639 | 9f99c226-c577-49f1-9b72-5d56746350b5 ==============================
+[0m14:49:37.935639 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:49:37.936629 [debug] [MainThread]: running dbt with arguments {'empty': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'hints_enabled': 'True', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/home/nineleaps/ride-hailing-lakehouse/transformation/logs', 'quiet': 'False', 'debug': 'False', 'use_colors': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'use_experimental_parser': 'False', 'introspect': 'True', 'log_cache_events': 'False', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'profiles_dir': '.', 'warn_error': 'None', 'static_parser': 'True', 'printer_width': '80', 'indirect_selection': 'eager'}
+[0m14:49:38.562088 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '9f99c226-c577-49f1-9b72-5d56746350b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aceaa90bce0>]}
+[0m14:49:38.696051 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '9f99c226-c577-49f1-9b72-5d56746350b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7acea6e00af0>]}
+[0m14:49:38.699711 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:49:38.818197 [debug] [MainThread]: checksum: 219dd4bf4539eef7cfe7b1ea6c0e8ad3635e32acfabd20112891b509168e0163, vars: {}, profile: bengaluru_lakehouse, target: dev, version: 1.12.8
+[0m14:49:38.819497 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m14:49:38.820333 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '9f99c226-c577-49f1-9b72-5d56746350b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7acea1aa4050>]}
+[0m14:49:38.831779 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Parsing Error
+  The schema file at models/dbt_project.yml is invalid because the value of 'models' is not a list
+[0m14:49:38.833484 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 1.0584124, "process_in_blocks": "2232", "process_kernel_time": 0.156876, "process_mem_max_rss": "140116", "process_out_blocks": "8", "process_user_time": 3.271419}
+[0m14:49:38.834695 [debug] [MainThread]: Command `dbt run` failed at 14:49:38.834398 after 1.06 seconds
+[0m14:49:38.835491 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7acea1b0f4d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7acea1b0f5c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7acea6d584b0>]}
+[0m14:49:38.836197 [debug] [MainThread]: Flushing usage events
+[0m14:49:40.149930 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:49:43.383940 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71f3b7d99d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71f3b9bb0b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71f3b66139d0>]}
+
+
+============================== 14:49:43.389260 | 76159b21-b958-4358-bdd4-fe532dda6d86 ==============================
+[0m14:49:43.389260 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:49:43.390328 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'introspect': 'True', 'empty': 'None', 'warn_error': 'None', 'hints_enabled': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'maximum_seed_size_mib': '1', 'log_path': '/home/nineleaps/ride-hailing-lakehouse/transformation/logs', 'version_check': 'True', 'write_json': 'True', 'quiet': 'False', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'partial_parse': 'True', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'no_print': 'None', 'debug': 'False', 'profiles_dir': '.', 'printer_width': '80', 'target_path': 'None', 'log_cache_events': 'False', 'invocation_command': 'dbt test --profiles-dir .'}
+[0m14:49:43.897421 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '76159b21-b958-4358-bdd4-fe532dda6d86', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71f3ba21fce0>]}
+[0m14:49:44.028985 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '76159b21-b958-4358-bdd4-fe532dda6d86', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71f3b661caf0>]}
+[0m14:49:44.032389 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:49:44.147791 [debug] [MainThread]: checksum: 219dd4bf4539eef7cfe7b1ea6c0e8ad3635e32acfabd20112891b509168e0163, vars: {}, profile: bengaluru_lakehouse, target: dev, version: 1.12.8
+[0m14:49:44.148968 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m14:49:44.149654 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '76159b21-b958-4358-bdd4-fe532dda6d86', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71f3b12b8050>]}
+[0m14:49:44.158614 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Parsing Error
+  The schema file at models/dbt_project.yml is invalid because the value of 'models' is not a list
+[0m14:49:44.160330 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": false, "command_wall_clock_time": 0.9291234, "process_in_blocks": "0", "process_kernel_time": 0.205116, "process_mem_max_rss": "140540", "process_out_blocks": "8", "process_user_time": 3.149794}
+[0m14:49:44.161286 [debug] [MainThread]: Command `dbt test` failed at 14:49:44.161049 after 0.93 seconds
+[0m14:49:44.162088 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71f3b13134d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71f3b13135c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71f3b65644b0>]}
+[0m14:49:44.162792 [debug] [MainThread]: Flushing usage events
+[0m14:49:45.618993 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:59:36.113550 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d47791d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d49558a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d460139d0>]}
+
+
+============================== 14:59:36.118711 | c03de45d-65b5-4e24-af62-811319cb9851 ==============================
+[0m14:59:36.118711 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:59:36.119709 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'target_path': 'None', 'invocation_command': 'dbt run --profiles-dir .', 'version_check': 'True', 'no_print': 'None', 'use_colors': 'True', 'write_json': 'True', 'introspect': 'True', 'static_parser': 'True', 'partial_parse': 'True', 'maximum_seed_size_mib': '1', 'fail_fast': 'False', 'log_format': 'default', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'quiet': 'False', 'debug': 'False', 'log_path': '/home/nineleaps/ride-hailing-lakehouse/transformation/logs', 'cache_selected_only': 'False', 'profiles_dir': '.', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'hints_enabled': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'empty': 'False'}
+[0m14:59:36.611172 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c03de45d-65b5-4e24-af62-811319cb9851', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d49b13ce0>]}
+[0m14:59:36.736434 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c03de45d-65b5-4e24-af62-811319cb9851', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d46008af0>]}
+[0m14:59:36.739645 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:59:36.840169 [debug] [MainThread]: checksum: 219dd4bf4539eef7cfe7b1ea6c0e8ad3635e32acfabd20112891b509168e0163, vars: {}, profile: bengaluru_lakehouse, target: dev, version: 1.12.8
+[0m14:59:36.841280 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m14:59:36.841970 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'c03de45d-65b5-4e24-af62-811319cb9851', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d40cac050>]}
+[0m14:59:39.648804 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c03de45d-65b5-4e24-af62-811319cb9851', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d3f1235c0>]}
+[0m14:59:39.817931 [debug] [MainThread]: Wrote artifact WritableManifest to /home/nineleaps/ride-hailing-lakehouse/transformation/target/manifest.json
+[0m14:59:39.821443 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/nineleaps/ride-hailing-lakehouse/transformation/target/semantic_manifest.json
+[0m14:59:39.859391 [debug] [MainThread]: Wrote artifact OsiDocument to /home/nineleaps/ride-hailing-lakehouse/transformation/target/osi_document.json
+[0m14:59:39.873610 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c03de45d-65b5-4e24-af62-811319cb9851', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d3ec191d0>]}
+[0m14:59:39.874453 [info ] [MainThread]: Found 2 models, 5 data tests, 514 macros
+[0m14:59:39.875250 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c03de45d-65b5-4e24-af62-811319cb9851', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d3ec006d0>]}
+[0m14:59:39.878705 [info ] [MainThread]: 
+[0m14:59:39.879418 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:59:39.880223 [info ] [MainThread]: 
+[0m14:59:39.881346 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m14:59:39.890346 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_lakehouse'
+[0m14:59:39.947160 [debug] [ThreadPool]: Using duckdb connection "list_lakehouse"
+[0m14:59:39.947881 [debug] [ThreadPool]: On list_lakehouse: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "connection_name": "list_lakehouse"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"lakehouse"'
+    
+  
+  
+[0m14:59:39.948495 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:59:40.073369 [debug] [ThreadPool]: SQL status: OK in 0.125 seconds
+[0m14:59:40.075426 [debug] [ThreadPool]: On list_lakehouse: Close
+[0m14:59:40.076700 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_lakehouse, now create_lakehouse_main)
+[0m14:59:40.077624 [debug] [ThreadPool]: Creating schema "database: "lakehouse"
+schema: "main"
+"
+[0m14:59:40.089761 [debug] [ThreadPool]: Using duckdb connection "create_lakehouse_main"
+[0m14:59:40.090460 [debug] [ThreadPool]: On create_lakehouse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "connection_name": "create_lakehouse_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='lakehouse'
+        and type != 'duckdb'
+    
+  
+[0m14:59:40.091050 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:59:40.093922 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m14:59:40.095996 [debug] [ThreadPool]: Using duckdb connection "create_lakehouse_main"
+[0m14:59:40.096644 [debug] [ThreadPool]: On create_lakehouse_main: BEGIN
+[0m14:59:40.097618 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m14:59:40.098223 [debug] [ThreadPool]: Using duckdb connection "create_lakehouse_main"
+[0m14:59:40.098844 [debug] [ThreadPool]: On create_lakehouse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "connection_name": "create_lakehouse_main"} */
+
+    
+    
+        create schema if not exists "lakehouse"."main"
+    
+[0m14:59:40.101238 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m14:59:40.102759 [debug] [ThreadPool]: On create_lakehouse_main: COMMIT
+[0m14:59:40.103410 [debug] [ThreadPool]: Using duckdb connection "create_lakehouse_main"
+[0m14:59:40.104016 [debug] [ThreadPool]: On create_lakehouse_main: COMMIT
+[0m14:59:40.104995 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m14:59:40.105653 [debug] [ThreadPool]: On create_lakehouse_main: Close
+[0m14:59:40.108029 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_lakehouse_main, now list_lakehouse_main)
+[0m14:59:40.116369 [debug] [ThreadPool]: Using duckdb connection "list_lakehouse_main"
+[0m14:59:40.117074 [debug] [ThreadPool]: On list_lakehouse_main: BEGIN
+[0m14:59:40.117668 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:59:40.118843 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m14:59:40.119476 [debug] [ThreadPool]: Using duckdb connection "list_lakehouse_main"
+[0m14:59:40.120150 [debug] [ThreadPool]: On list_lakehouse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "connection_name": "list_lakehouse_main"} */
+select
+      'lakehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'lakehouse'
+  
+[0m14:59:40.125197 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m14:59:40.127135 [debug] [ThreadPool]: On list_lakehouse_main: ROLLBACK
+[0m14:59:40.128120 [debug] [ThreadPool]: On list_lakehouse_main: Close
+[0m14:59:40.129397 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c03de45d-65b5-4e24-af62-811319cb9851', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d3e0c4710>]}
+[0m14:59:40.130231 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:59:40.130829 [debug] [MainThread]: On master: BEGIN
+[0m14:59:40.131404 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:59:40.132452 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:59:40.133083 [debug] [MainThread]: On master: COMMIT
+[0m14:59:40.133662 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:59:40.134245 [debug] [MainThread]: On master: COMMIT
+[0m14:59:40.135132 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:59:40.135749 [debug] [MainThread]: On master: Close
+[0m14:59:40.140241 [debug] [Thread-1 (]: Began running node model.bengaluru_surge_lakehouse.stg_bengaluru_traffic
+[0m14:59:40.141264 [info ] [Thread-1 (]: 1 of 2 START sql table model main.stg_bengaluru_traffic ........................ [RUN]
+[0m14:59:40.142233 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_lakehouse_main, now model.bengaluru_surge_lakehouse.stg_bengaluru_traffic)
+[0m14:59:40.142941 [debug] [Thread-1 (]: Began compiling node model.bengaluru_surge_lakehouse.stg_bengaluru_traffic
+[0m14:59:40.152314 [debug] [Thread-1 (]: Writing injected SQL for node "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"
+[0m14:59:40.153713 [debug] [Thread-1 (]: Began executing node model.bengaluru_surge_lakehouse.stg_bengaluru_traffic
+[0m14:59:40.155586 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"
+[0m14:59:40.156337 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.stg_bengaluru_traffic: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"} */
+select database_name, type from duckdb_databases()
+[0m14:59:40.157131 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:59:40.158959 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:59:40.161686 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"
+[0m14:59:40.162558 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.stg_bengaluru_traffic: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('lakehouse')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m14:59:40.175352 [debug] [Thread-1 (]: SQL status: OK in 0.012 seconds
+[0m14:59:40.339935 [debug] [Thread-1 (]: Writing runtime sql for node "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"
+[0m14:59:40.341940 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"
+[0m14:59:40.342796 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.stg_bengaluru_traffic: BEGIN
+[0m14:59:40.345029 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:59:40.346311 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"
+[0m14:59:40.347725 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.stg_bengaluru_traffic: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"} */
+
+    
+
+    create  table
+      "lakehouse"."main"."stg_bengaluru_traffic__dbt_tmp"
+  
+    
+    as (
+      WITH raw_events AS (
+    SELECT *
+    FROM read_parquet('s3://lakehouse/bronze/trips/*.parquet')
+),
+
+cleaned AS (
+    SELECT
+        CAST(event_time_ist AS TIMESTAMP) AS event_time_ist,
+        CAST(zone_id AS INTEGER) AS zone_id,
+        TRIM(zone_name) AS zone_name,
+        CAST(lat AS DOUBLE) AS lat,
+        CAST(lon AS DOUBLE) AS lon,
+        CAST(current_speed_kmh AS DOUBLE) AS current_speed_kmh,
+        CAST(free_flow_speed_kmh AS DOUBLE) AS free_flow_speed_kmh,
+        CAST(current_travel_time_sec AS INTEGER) AS current_travel_time_sec,
+        CAST(free_flow_travel_time_sec AS INTEGER) AS free_flow_travel_time_sec,
+        CAST(confidence AS DOUBLE) AS confidence,
+        CAST(speed_ratio AS DOUBLE) AS speed_ratio,
+        CAST(temp_c AS DOUBLE) AS temp_c,
+        CAST(rain_mm AS DOUBLE) AS rain_mm
+    FROM raw_events
+    WHERE free_flow_speed_kmh > 0
+      AND current_speed_kmh >= 0
+      AND zone_id IS NOT NULL
+),
+
+deduplicated AS (
+    SELECT
+        *,
+        ROW_NUMBER() OVER (
+            PARTITION BY zone_id, event_time_ist
+            ORDER BY confidence DESC
+        ) AS rn
+    FROM cleaned
+)
+
+SELECT
+    event_time_ist,
+    zone_id,
+    zone_name,
+    lat,
+    lon,
+    current_speed_kmh,
+    free_flow_speed_kmh,
+    current_travel_time_sec,
+    free_flow_travel_time_sec,
+    GREATEST(current_travel_time_sec - free_flow_travel_time_sec, 0) AS delay_sec,
+    confidence,
+    speed_ratio,
+    ROUND(GREATEST(1.0 - speed_ratio, 0.0), 3) AS congestion_index,
+    temp_c,
+    rain_mm
+FROM deduplicated
+WHERE rn = 1
+    );
+    
+  
+[0m14:59:40.409231 [debug] [Thread-1 (]: SQL status: OK in 0.060 seconds
+[0m14:59:40.419618 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"
+[0m14:59:40.420594 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.stg_bengaluru_traffic: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"} */
+alter table "lakehouse"."main"."stg_bengaluru_traffic__dbt_tmp" rename to "stg_bengaluru_traffic"
+[0m14:59:40.423823 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:59:40.457452 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.stg_bengaluru_traffic: COMMIT
+[0m14:59:40.458299 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"
+[0m14:59:40.459018 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.stg_bengaluru_traffic: COMMIT
+[0m14:59:40.465188 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m14:59:40.474274 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"
+[0m14:59:40.475104 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.stg_bengaluru_traffic: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "model.bengaluru_surge_lakehouse.stg_bengaluru_traffic"} */
+
+      drop table if exists "lakehouse"."main"."stg_bengaluru_traffic__dbt_backup" cascade
+    
+[0m14:59:40.476567 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:59:40.481257 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.stg_bengaluru_traffic: Close
+[0m14:59:40.484777 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c03de45d-65b5-4e24-af62-811319cb9851', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d4749e4c0>]}
+[0m14:59:40.486142 [info ] [Thread-1 (]: 1 of 2 OK created sql table model main.stg_bengaluru_traffic ................... [[32mOK[0m in 0.34s]
+[0m14:59:40.487617 [debug] [Thread-1 (]: Finished running node model.bengaluru_surge_lakehouse.stg_bengaluru_traffic
+[0m14:59:40.489395 [debug] [Thread-1 (]: Began running node model.bengaluru_surge_lakehouse.fct_zone_surge_features
+[0m14:59:40.490518 [info ] [Thread-1 (]: 2 of 2 START sql table model main.fct_zone_surge_features ...................... [RUN]
+[0m14:59:40.491579 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.bengaluru_surge_lakehouse.stg_bengaluru_traffic, now model.bengaluru_surge_lakehouse.fct_zone_surge_features)
+[0m14:59:40.492506 [debug] [Thread-1 (]: Began compiling node model.bengaluru_surge_lakehouse.fct_zone_surge_features
+[0m14:59:40.496961 [debug] [Thread-1 (]: Writing injected SQL for node "model.bengaluru_surge_lakehouse.fct_zone_surge_features"
+[0m14:59:40.498472 [debug] [Thread-1 (]: Began executing node model.bengaluru_surge_lakehouse.fct_zone_surge_features
+[0m14:59:40.504858 [debug] [Thread-1 (]: Writing runtime sql for node "model.bengaluru_surge_lakehouse.fct_zone_surge_features"
+[0m14:59:40.506120 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.fct_zone_surge_features"
+[0m14:59:40.506917 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.fct_zone_surge_features: BEGIN
+[0m14:59:40.508160 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:59:40.509999 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:59:40.511430 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.fct_zone_surge_features"
+[0m14:59:40.512675 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.fct_zone_surge_features: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "model.bengaluru_surge_lakehouse.fct_zone_surge_features"} */
+
+    
+
+    create  table
+      "lakehouse"."main"."fct_zone_surge_features__dbt_tmp"
+  
+    
+    as (
+      WITH silver AS (
+    SELECT * FROM "lakehouse"."main"."stg_bengaluru_traffic"
+),
+
+features AS (
+    SELECT
+        event_time_ist,
+        zone_id,
+        zone_name,
+        lat,
+        lon,
+        EXTRACT(HOUR FROM event_time_ist) AS hour_of_day,
+        EXTRACT(DOW FROM event_time_ist) AS day_of_week,
+        CASE
+            WHEN EXTRACT(HOUR FROM event_time_ist) IN (8, 9, 10, 17, 18, 19, 20) THEN 1
+            ELSE 0
+        END AS is_peak_hour,
+        CASE WHEN rain_mm > 0 THEN 1 ELSE 0 END AS is_raining,
+        current_speed_kmh,
+        free_flow_speed_kmh,
+        delay_sec,
+        speed_ratio,
+        congestion_index,
+        temp_c,
+        rain_mm,
+        LAG(speed_ratio, 1) OVER (
+            PARTITION BY zone_id
+            ORDER BY event_time_ist
+        ) AS prev_speed_ratio,
+        AVG(congestion_index) OVER (
+            PARTITION BY zone_id
+            ORDER BY event_time_ist
+            ROWS BETWEEN 3 PRECEDING AND CURRENT ROW
+        ) AS rolling_congestion_4w
+    FROM silver
+)
+
+SELECT
+    *,
+    ROUND(
+        LEAST(
+            2.5,
+            GREATEST(
+                1.0,
+                1.0
+                + (congestion_index * 1.2)
+                + (CASE WHEN rain_mm > 0 THEN 0.25 ELSE 0.0 END)
+                + (CASE WHEN is_peak_hour = 1 THEN 0.15 ELSE 0.0 END)
+            )
+        ),
+        2
+    ) AS surge_multiplier
+FROM features
+    );
+    
+  
+[0m14:59:40.537447 [debug] [Thread-1 (]: SQL status: OK in 0.024 seconds
+[0m14:59:40.541820 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.fct_zone_surge_features"
+[0m14:59:40.542688 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.fct_zone_surge_features: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "model.bengaluru_surge_lakehouse.fct_zone_surge_features"} */
+alter table "lakehouse"."main"."fct_zone_surge_features__dbt_tmp" rename to "fct_zone_surge_features"
+[0m14:59:40.544207 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:59:40.547608 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.fct_zone_surge_features: COMMIT
+[0m14:59:40.548370 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.fct_zone_surge_features"
+[0m14:59:40.549086 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.fct_zone_surge_features: COMMIT
+[0m14:59:40.553434 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m14:59:40.556431 [debug] [Thread-1 (]: Using duckdb connection "model.bengaluru_surge_lakehouse.fct_zone_surge_features"
+[0m14:59:40.557185 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.fct_zone_surge_features: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "model.bengaluru_surge_lakehouse.fct_zone_surge_features"} */
+
+      drop table if exists "lakehouse"."main"."fct_zone_surge_features__dbt_backup" cascade
+    
+[0m14:59:40.558476 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:59:40.560827 [debug] [Thread-1 (]: On model.bengaluru_surge_lakehouse.fct_zone_surge_features: Close
+[0m14:59:40.562053 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c03de45d-65b5-4e24-af62-811319cb9851', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d3c74e8f0>]}
+[0m14:59:40.563354 [info ] [Thread-1 (]: 2 of 2 OK created sql table model main.fct_zone_surge_features ................. [[32mOK[0m in 0.07s]
+[0m14:59:40.564592 [debug] [Thread-1 (]: Finished running node model.bengaluru_surge_lakehouse.fct_zone_surge_features
+[0m14:59:40.567110 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:59:40.567812 [debug] [MainThread]: On master: BEGIN
+[0m14:59:40.568528 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:59:40.570214 [debug] [MainThread]: SQL status: OK in 0.002 seconds
+[0m14:59:40.570962 [debug] [MainThread]: On master: COMMIT
+[0m14:59:40.571618 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:59:40.572245 [debug] [MainThread]: On master: COMMIT
+[0m14:59:40.573253 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:59:40.573904 [debug] [MainThread]: On master: Close
+[0m14:59:40.574785 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:59:40.575431 [debug] [MainThread]: Connection 'model.bengaluru_surge_lakehouse.fct_zone_surge_features' was properly closed.
+[0m14:59:40.576165 [info ] [MainThread]: 
+[0m14:59:40.576876 [info ] [MainThread]: Finished running 2 table models in 0 hours 0 minutes and 0.70 seconds (0.70s).
+[0m14:59:40.578786 [debug] [MainThread]: Command end result
+[0m14:59:40.715762 [debug] [MainThread]: Wrote artifact WritableManifest to /home/nineleaps/ride-hailing-lakehouse/transformation/target/manifest.json
+[0m14:59:40.719146 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/nineleaps/ride-hailing-lakehouse/transformation/target/semantic_manifest.json
+[0m14:59:40.722631 [debug] [MainThread]: Wrote artifact OsiDocument to /home/nineleaps/ride-hailing-lakehouse/transformation/target/osi_document.json
+[0m14:59:40.734648 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/nineleaps/ride-hailing-lakehouse/transformation/target/run_results.json
+[0m14:59:40.735305 [info ] [MainThread]: 
+[0m14:59:40.736002 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:59:40.736632 [info ] [MainThread]: 
+[0m14:59:40.737306 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=2
+[0m14:59:40.738816 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 4.775983, "process_in_blocks": "16472", "process_kernel_time": 0.337133, "process_mem_max_rss": "234596", "process_out_blocks": "3960", "process_user_time": 7.384023}
+[0m14:59:40.739697 [debug] [MainThread]: Command `dbt run` succeeded at 14:59:40.739509 after 4.78 seconds
+[0m14:59:40.740379 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d3ec78150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d3f238250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755d45e59b00>]}
+[0m14:59:40.741067 [debug] [MainThread]: Flushing usage events
+[0m14:59:41.980890 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:59:45.435193 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a3260299d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a32620b8a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a325eb139d0>]}
+
+
+============================== 14:59:45.440418 | 3c89be7b-d2cb-4520-b253-4172c4850304 ==============================
+[0m14:59:45.440418 [info ] [MainThread]: Running with dbt=1.12.8
+[0m14:59:45.441400 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'printer_width': '80', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'fail_fast': 'False', 'introspect': 'True', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '.', 'no_print': 'None', 'target_path': 'None', 'quiet': 'False', 'hints_enabled': 'True', 'log_path': '/home/nineleaps/ride-hailing-lakehouse/transformation/logs', 'cache_selected_only': 'False', 'invocation_command': 'dbt test --profiles-dir .', 'empty': 'None', 'warn_error': 'None', 'use_colors': 'True', 'write_json': 'True', 'maximum_seed_size_mib': '1', 'log_format': 'default', 'debug': 'False', 'version_check': 'True'}
+[0m14:59:45.943916 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3c89be7b-d2cb-4520-b253-4172c4850304', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a3262723ce0>]}
+[0m14:59:46.072631 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3c89be7b-d2cb-4520-b253-4172c4850304', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a325eb1caf0>]}
+[0m14:59:46.075853 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m14:59:46.178310 [debug] [MainThread]: checksum: 219dd4bf4539eef7cfe7b1ea6c0e8ad3635e32acfabd20112891b509168e0163, vars: {}, profile: bengaluru_lakehouse, target: dev, version: 1.12.8
+[0m14:59:46.381620 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:59:46.382332 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:59:46.382876 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:59:46.400267 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3c89be7b-d2cb-4520-b253-4172c4850304', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a32597c7a50>]}
+[0m14:59:46.609836 [debug] [MainThread]: Wrote artifact WritableManifest to /home/nineleaps/ride-hailing-lakehouse/transformation/target/manifest.json
+[0m14:59:46.613206 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/nineleaps/ride-hailing-lakehouse/transformation/target/semantic_manifest.json
+[0m14:59:46.633383 [debug] [MainThread]: Wrote artifact OsiDocument to /home/nineleaps/ride-hailing-lakehouse/transformation/target/osi_document.json
+[0m14:59:46.662224 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3c89be7b-d2cb-4520-b253-4172c4850304', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a325947cd70>]}
+[0m14:59:46.663155 [info ] [MainThread]: Found 2 models, 5 data tests, 514 macros
+[0m14:59:46.663817 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3c89be7b-d2cb-4520-b253-4172c4850304', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a3259372430>]}
+[0m14:59:46.667553 [info ] [MainThread]: 
+[0m14:59:46.668261 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:59:46.669083 [info ] [MainThread]: 
+[0m14:59:46.670311 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m14:59:46.679133 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_lakehouse_main'
+[0m14:59:46.736851 [debug] [ThreadPool]: Using duckdb connection "list_lakehouse_main"
+[0m14:59:46.737624 [debug] [ThreadPool]: On list_lakehouse_main: BEGIN
+[0m14:59:46.738271 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:59:46.847109 [debug] [ThreadPool]: SQL status: OK in 0.109 seconds
+[0m14:59:46.847874 [debug] [ThreadPool]: Using duckdb connection "list_lakehouse_main"
+[0m14:59:46.848572 [debug] [ThreadPool]: On list_lakehouse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "connection_name": "list_lakehouse_main"} */
+select
+      'lakehouse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'lakehouse'
+  
+[0m14:59:46.857716 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m14:59:46.860314 [debug] [ThreadPool]: On list_lakehouse_main: ROLLBACK
+[0m14:59:46.861484 [debug] [ThreadPool]: On list_lakehouse_main: Close
+[0m14:59:46.863927 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3c89be7b-d2cb-4520-b253-4172c4850304', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a325894b450>]}
+[0m14:59:46.864791 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:59:46.865424 [debug] [MainThread]: On master: BEGIN
+[0m14:59:46.866116 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:59:46.867526 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:59:46.868203 [debug] [MainThread]: On master: COMMIT
+[0m14:59:46.868806 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:59:46.869450 [debug] [MainThread]: On master: COMMIT
+[0m14:59:46.870504 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:59:46.871177 [debug] [MainThread]: On master: Close
+[0m14:59:46.875147 [debug] [Thread-1 (]: Began running node test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0
+[0m14:59:46.875921 [info ] [Thread-1 (]: 1 of 5 START test not_null_fct_zone_surge_features_surge_multiplier ............ [RUN]
+[0m14:59:46.876856 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_lakehouse_main, now test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0)
+[0m14:59:46.877593 [debug] [Thread-1 (]: Began compiling node test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0
+[0m14:59:46.908155 [debug] [Thread-1 (]: Writing injected SQL for node "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0"
+[0m14:59:46.909258 [debug] [Thread-1 (]: Began executing node test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0
+[0m14:59:46.911075 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0"
+[0m14:59:46.912451 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0"} */
+select database_name, type from duckdb_databases()
+[0m14:59:46.913280 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:59:46.915208 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:59:46.917387 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0"
+[0m14:59:46.918151 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('lakehouse')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m14:59:46.930757 [debug] [Thread-1 (]: SQL status: OK in 0.012 seconds
+[0m14:59:46.960927 [debug] [Thread-1 (]: Writing runtime sql for node "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0"
+[0m14:59:46.962587 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0"
+[0m14:59:46.963363 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0: BEGIN
+[0m14:59:46.964514 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m14:59:46.965252 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0"
+[0m14:59:46.965950 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select surge_multiplier
+from "lakehouse"."main"."fct_zone_surge_features"
+where surge_multiplier is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:46.971928 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m14:59:46.978991 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0: ROLLBACK
+[0m14:59:46.980200 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0: Close
+[0m14:59:46.981328 [info ] [Thread-1 (]: 1 of 5 PASS not_null_fct_zone_surge_features_surge_multiplier .................. [[32mPASS[0m in 0.10s]
+[0m14:59:46.982583 [debug] [Thread-1 (]: Finished running node test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0
+[0m14:59:46.983373 [debug] [Thread-1 (]: Began running node test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05
+[0m14:59:46.984093 [info ] [Thread-1 (]: 2 of 5 START test not_null_fct_zone_surge_features_zone_id ..................... [RUN]
+[0m14:59:46.985047 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_surge_multiplier.17389403e0, now test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05)
+[0m14:59:46.985777 [debug] [Thread-1 (]: Began compiling node test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05
+[0m14:59:46.996903 [debug] [Thread-1 (]: Writing injected SQL for node "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05"
+[0m14:59:46.998005 [debug] [Thread-1 (]: Began executing node test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05
+[0m14:59:47.000996 [debug] [Thread-1 (]: Writing runtime sql for node "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05"
+[0m14:59:47.001943 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05"
+[0m14:59:47.002642 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05: BEGIN
+[0m14:59:47.003317 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:59:47.004456 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:59:47.005167 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05"
+[0m14:59:47.005853 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select zone_id
+from "lakehouse"."main"."fct_zone_surge_features"
+where zone_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:47.008190 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:59:47.010617 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05: ROLLBACK
+[0m14:59:47.012214 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05: Close
+[0m14:59:47.014496 [info ] [Thread-1 (]: 2 of 5 PASS not_null_fct_zone_surge_features_zone_id ........................... [[32mPASS[0m in 0.03s]
+[0m14:59:47.016538 [debug] [Thread-1 (]: Finished running node test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05
+[0m14:59:47.017463 [debug] [Thread-1 (]: Began running node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095
+[0m14:59:47.018404 [info ] [Thread-1 (]: 3 of 5 START test not_null_stg_bengaluru_traffic_event_time_ist ................ [RUN]
+[0m14:59:47.019410 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.bengaluru_surge_lakehouse.not_null_fct_zone_surge_features_zone_id.e29e504b05, now test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095)
+[0m14:59:47.020237 [debug] [Thread-1 (]: Began compiling node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095
+[0m14:59:47.031688 [debug] [Thread-1 (]: Writing injected SQL for node "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095"
+[0m14:59:47.032667 [debug] [Thread-1 (]: Began executing node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095
+[0m14:59:47.035599 [debug] [Thread-1 (]: Writing runtime sql for node "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095"
+[0m14:59:47.036570 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095"
+[0m14:59:47.037356 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095: BEGIN
+[0m14:59:47.038009 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:59:47.039141 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:59:47.039819 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095"
+[0m14:59:47.040514 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select event_time_ist
+from "lakehouse"."main"."stg_bengaluru_traffic"
+where event_time_ist is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:47.042706 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:59:47.045573 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095: ROLLBACK
+[0m14:59:47.046875 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095: Close
+[0m14:59:47.048112 [info ] [Thread-1 (]: 3 of 5 PASS not_null_stg_bengaluru_traffic_event_time_ist ...................... [[32mPASS[0m in 0.03s]
+[0m14:59:47.049302 [debug] [Thread-1 (]: Finished running node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095
+[0m14:59:47.050177 [debug] [Thread-1 (]: Began running node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594
+[0m14:59:47.050928 [info ] [Thread-1 (]: 4 of 5 START test not_null_stg_bengaluru_traffic_speed_ratio ................... [RUN]
+[0m14:59:47.051943 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_event_time_ist.6142c9f095, now test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594)
+[0m14:59:47.052783 [debug] [Thread-1 (]: Began compiling node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594
+[0m14:59:47.064610 [debug] [Thread-1 (]: Writing injected SQL for node "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594"
+[0m14:59:47.066271 [debug] [Thread-1 (]: Began executing node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594
+[0m14:59:47.069748 [debug] [Thread-1 (]: Writing runtime sql for node "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594"
+[0m14:59:47.070911 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594"
+[0m14:59:47.071623 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594: BEGIN
+[0m14:59:47.072279 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:59:47.073487 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:59:47.074197 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594"
+[0m14:59:47.074885 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select speed_ratio
+from "lakehouse"."main"."stg_bengaluru_traffic"
+where speed_ratio is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:47.077255 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m14:59:47.080273 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594: ROLLBACK
+[0m14:59:47.081476 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594: Close
+[0m14:59:47.082600 [info ] [Thread-1 (]: 4 of 5 PASS not_null_stg_bengaluru_traffic_speed_ratio ......................... [[32mPASS[0m in 0.03s]
+[0m14:59:47.083805 [debug] [Thread-1 (]: Finished running node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594
+[0m14:59:47.084599 [debug] [Thread-1 (]: Began running node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371
+[0m14:59:47.085333 [info ] [Thread-1 (]: 5 of 5 START test not_null_stg_bengaluru_traffic_zone_id ....................... [RUN]
+[0m14:59:47.086326 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_speed_ratio.692dc2b594, now test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371)
+[0m14:59:47.087192 [debug] [Thread-1 (]: Began compiling node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371
+[0m14:59:47.098313 [debug] [Thread-1 (]: Writing injected SQL for node "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371"
+[0m14:59:47.099301 [debug] [Thread-1 (]: Began executing node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371
+[0m14:59:47.102293 [debug] [Thread-1 (]: Writing runtime sql for node "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371"
+[0m14:59:47.103288 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371"
+[0m14:59:47.104152 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371: BEGIN
+[0m14:59:47.104798 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:59:47.105964 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:59:47.106665 [debug] [Thread-1 (]: Using duckdb connection "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371"
+[0m14:59:47.107364 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "bengaluru_lakehouse", "target_name": "dev", "node_id": "test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select zone_id
+from "lakehouse"."main"."stg_bengaluru_traffic"
+where zone_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:47.109470 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m14:59:47.112276 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371: ROLLBACK
+[0m14:59:47.113523 [debug] [Thread-1 (]: On test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371: Close
+[0m14:59:47.114679 [info ] [Thread-1 (]: 5 of 5 PASS not_null_stg_bengaluru_traffic_zone_id ............................. [[32mPASS[0m in 0.03s]
+[0m14:59:47.115841 [debug] [Thread-1 (]: Finished running node test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371
+[0m14:59:47.118213 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:59:47.118929 [debug] [MainThread]: On master: BEGIN
+[0m14:59:47.119527 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:59:47.120841 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m14:59:47.121712 [debug] [MainThread]: On master: COMMIT
+[0m14:59:47.122463 [debug] [MainThread]: Using duckdb connection "master"
+[0m14:59:47.123153 [debug] [MainThread]: On master: COMMIT
+[0m14:59:47.124212 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m14:59:47.124860 [debug] [MainThread]: On master: Close
+[0m14:59:47.125688 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:59:47.126423 [debug] [MainThread]: Connection 'test.bengaluru_surge_lakehouse.not_null_stg_bengaluru_traffic_zone_id.10f7c6c371' was properly closed.
+[0m14:59:47.127449 [info ] [MainThread]: 
+[0m14:59:47.128389 [info ] [MainThread]: Finished running 5 data tests in 0 hours 0 minutes and 0.46 seconds (0.46s).
+[0m14:59:47.131638 [debug] [MainThread]: Command end result
+[0m14:59:47.188201 [debug] [MainThread]: Wrote artifact WritableManifest to /home/nineleaps/ride-hailing-lakehouse/transformation/target/manifest.json
+[0m14:59:47.191446 [debug] [MainThread]: Wrote artifact SemanticManifest to /home/nineleaps/ride-hailing-lakehouse/transformation/target/semantic_manifest.json
+[0m14:59:47.194629 [debug] [MainThread]: Wrote artifact OsiDocument to /home/nineleaps/ride-hailing-lakehouse/transformation/target/osi_document.json
+[0m14:59:47.208209 [debug] [MainThread]: Wrote artifact RunExecutionResult to /home/nineleaps/ride-hailing-lakehouse/transformation/target/run_results.json
+[0m14:59:47.208894 [info ] [MainThread]: 
+[0m14:59:47.209755 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:59:47.210532 [info ] [MainThread]: 
+[0m14:59:47.211394 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m14:59:47.213152 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 1.9303446, "process_in_blocks": "1456", "process_kernel_time": 0.224574, "process_mem_max_rss": "195456", "process_out_blocks": "2736", "process_user_time": 4.428615}
+[0m14:59:47.214149 [debug] [MainThread]: Command `dbt test` succeeded at 14:59:47.213928 after 1.93 seconds
+[0m14:59:47.214863 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a32589d6090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a325814f280>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a325814f3e0>]}
+[0m14:59:47.215795 [debug] [MainThread]: Flushing usage events
+[0m14:59:48.556839 [debug] [MainThread]: An error was encountered while trying to flush usage events
