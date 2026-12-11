@@ -1,5 +1,6 @@
 from contextlib import asynccontextmanager
 from typing import Any
+
 import duckdb
 import joblib
 import pandas as pd
@@ -24,7 +25,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(
     title="Bengaluru Ride-Hailing Surge Prediction API",
-    version="1.0.0",
+    version="1.1.0",
     lifespan=lifespan,
 )
 
@@ -50,6 +51,24 @@ def clamp_surge(value: float) -> float:
     return round(min(2.5, max(1.0, float(value))), 2)
 
 
+def compute_shap_breakdown(df: pd.DataFrame) -> list[dict[str, Any]]:
+    model = ml_artifacts["model"]
+    features = ml_artifacts["features"]
+    contribs = model.predict(df[features], pred_contrib=True)
+
+    breakdowns = []
+    for row in contribs:
+        feature_shaps = {
+            feat: round(float(val), 4)
+            for feat, val in zip(features, row[:-1])
+        }
+        breakdowns.append({
+            "base_value": round(float(row[-1]), 4),
+            "shap_contributions": feature_shaps,
+        })
+    return breakdowns
+
+
 @app.get("/health")
 def health_check():
     return {
@@ -67,10 +86,13 @@ def predict_surge(payload: SurgeRequest):
     features = ml_artifacts["features"]
     df = pd.DataFrame([payload.model_dump()])[features]
     raw_pred = ml_artifacts["model"].predict(df)[0]
+    shap_info = compute_shap_breakdown(df)[0]
 
     return {
         "zone_id": payload.zone_id,
         "predicted_next_surge": clamp_surge(raw_pred),
+        "base_value": shap_info["base_value"],
+        "shap_contributions": shap_info["shap_contributions"],
     }
 
 
@@ -104,9 +126,10 @@ def get_latest_zone_forecasts():
     df["prev_speed_ratio"] = df["prev_speed_ratio_filled"]
     features = ml_artifacts["features"]
     preds = ml_artifacts["model"].predict(df[features])
+    shap_list = compute_shap_breakdown(df)
 
     results = []
-    for row, pred in zip(df.to_dict(orient="records"), preds):
+    for row, pred, shap_info in zip(df.to_dict(orient="records"), preds, shap_list):
         results.append({
             "event_time_ist": str(row["event_time_ist"]),
             "zone_id": int(row["zone_id"]),
@@ -120,6 +143,8 @@ def get_latest_zone_forecasts():
             "rain_mm": float(row["rain_mm"]),
             "current_surge": float(row["surge_multiplier"]),
             "predicted_next_surge": clamp_surge(pred),
+            "base_value": shap_info["base_value"],
+            "shap_contributions": shap_info["shap_contributions"],
         })
 
     return {"zones": results}
