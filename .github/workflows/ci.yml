@@ -27,4 +27,4 @@ jobs:
         run: ruff check api tests
 
       - name: Run pytest
-        run: pytest -v
+        run: python -m pytest -v
