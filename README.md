@@ -1,5 +1,7 @@
 # Bengaluru Real-Time Ride-Hailing Surge Lakehouse
 
+[![CI](https://github.com/keertankarri/ride-hailing-dynamic-pricing-lakehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/keertankarri/ride-hailing-dynamic-pricing-lakehouse/actions/workflows/ci.yml)
+
 An end-to-end streaming data lakehouse and machine learning system built on **100% free, live Bengaluru traffic and weather feeds**. It ingests real-time road speeds and rainfall across 12 Bengaluru zones, transforms them through a Medallion architecture, forecasts next-interval surge multipliers with **LightGBM + exact TreeSHAP explainability**, and fires real-time **Slack congestion alerts** via Kafka pub/sub fan-out.
 
 ---
