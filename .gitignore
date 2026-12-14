@@ -1,7 +1,14 @@
+.env
 .venv/
 __pycache__/
 *.pyc
-data/raw/*.parquet
-mlruns/
-.envdata/*.duckdb*
+.pytest_cache/
+.ruff_cache/
+data/
+*.duckdb
+*.duckdb.wal
 ml/*.joblib
+mlruns/
+mlflow.db
+transformation/target/
+transformation/logs/

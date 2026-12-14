@@ -1,0 +1,17 @@
+
+pandas
+pyarrow
+kafka-python-ng
+boto3
+duckdb
+dbt-duckdb
+lightgbm
+scikit-learn
+mlflow
+fastapi
+uvicorn
+streamlit
+plotly
+requests
+
+
